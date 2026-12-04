@@ -1,2 +1,2 @@
 # PlayTube
-"PlayTube" — o seu próprio YouTube, construído com CSS Grid
+"PlayTube" — o seu próprio YouTube,  construído com CSS Grid
