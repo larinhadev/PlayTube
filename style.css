@@ -1,1 +1,4 @@
-
+/* Definindo uma cor pro fundo da página */
+body {
+    background-color: #1A1C23;
+}
