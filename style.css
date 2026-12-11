@@ -21,6 +21,10 @@ body {
 .topo {
   grid-area: topo;
   background-color: #222;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 10px 25px;
 }
 
 .sidebar {
