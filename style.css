@@ -17,3 +17,23 @@ body {
   gap: 10px;
   min-height: 100vh;
 }
+
+.topo {
+  grid-area: topo;
+  background-color: #222;
+}
+
+.sidebar {
+  grid-area: sidebar;
+  background-color: #181818;
+}
+
+.conteudo {
+  grid-area: conteudo;
+  background-color: #252525;
+}
+
+.rodape {
+  grid-area: rodape;
+  background-color: #181818;
+}
