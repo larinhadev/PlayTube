@@ -37,6 +37,11 @@ body {
   background-color: #252525;
 }
 
+.rodape {
+  grid-area: rodape;
+  background-color: #181818;
+}
+
 .marca{
   display: flex;
   align-items: center;
