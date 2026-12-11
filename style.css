@@ -8,8 +8,8 @@ body {
 
 .container {
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  grid-template-rows: 1fr 1fr;
+  grid-template-columns: 200px 1fr;
+  grid-template-rows: 80px 1fr 60px;
   grid-template-areas: 
   "topo topo"
   "sidebar conteudo"
