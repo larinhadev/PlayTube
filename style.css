@@ -42,6 +42,13 @@ body {
   background-color: #181818;
 }
 
-.logo{
-   width: 100px;
+.marca{
+  display: flex;
+  align-items: center;
+  gap: 5px;
 }
+
+.logo{
+   width: 70px;
+}
+
